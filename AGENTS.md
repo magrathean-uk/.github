@@ -1,20 +1,9 @@
-# Repository context
+# Shared community files
 
-This is the `magrathean-uk/.github` community-policy repository. It contains Markdown policies and GitHub issue forms. It has no application, package manifest, build, test suite or CI workflow. GitHub uses applicable community files as organisation defaults; this agent context is local to this repository.
+These files provide defaults for projects in the organisation. Before changing a default, check whether the intended repository has its own override. Keep public issue intake separate from private reporting. Never ask contributors for private records or sensitive examples.
 
-`README.md` and `CONTRIBUTING.md` describe shared defaults and repository-specific overrides. The repository also contains legal, security, safe-harbour and conduct documents. Issue forms and `config.yml` include the private security reporting route. `CLAUDE.md` imports this file.
+Read `README.md` and `CONTRIBUTING.md` for the ownership of shared policies. Check `.github/ISSUE_TEMPLATE/` for issue forms and `.github/PULL_REQUEST_TEMPLATE.md` for the proposed change summary. Treat the wording in `LEGAL.md` as owner-controlled.
 
-## Documentation check references
+For a documentation change run `git diff --check`, preview the edited Markdown and follow relative links from their final location. For forms, also check YAML structure, field identifiers, required choices and how a contributor reaches the right reporting route. Report which repositories inherit the change. There is no application build to run.
 
-These read-only commands inspect scope and whitespace:
-
-```sh
-GIT_OPTIONAL_LOCKS=0 git status --short
-GIT_OPTIONAL_LOCKS=0 git diff --check
-```
-
-Relative links, external destinations, headings and Markdown fences are useful documentation review surfaces. GitHub issue-form structure includes YAML syntax, unique field IDs, supported field types and required-field syntax. GitHub rendering provides a preview of Markdown and forms.
-
-## URL migration reference
-
-[NEXT-RELEASE-URLS.md](NEXT-RELEASE-URLS.md) records the planned move to product sites at `https://magrathean.uk/solutions/<slug>/` and support addresses at `contact+<slug>@magrathean.uk`.
+Keep legal changes, publication and changes to repository settings separate from editorial review.
