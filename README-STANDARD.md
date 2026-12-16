@@ -1,0 +1,103 @@
+# Repository page standard
+
+Every `magrathean-uk` repository, public or private, uses this layout for its
+`README.md` and its GitHub About box. The model is the TeslaMate README without its
+badge row: a short header, a few facts, then documentation, features, screenshots,
+licence and credits, in that order.
+
+## Header
+
+```html
+<p align="center">
+  <img src=".github/icon.png" width="96" height="96" alt="">
+</p>
+
+<h1 align="center">Name</h1>
+
+<p align="center">One sentence: what it is and who it is for.</p>
+
+<p align="center">
+  <a href="https://example">Website</a> ·
+  <a href="https://github.com/magrathean-uk/NAME/tree/main/docs">Documentation</a> ·
+  <a href="https://github.com/magrathean-uk/NAME/releases">Releases</a>
+</p>
+```
+
+- Icon: only when the product has a real icon (an app icon or the Magrathean brand
+  mark). Store it as `.github/icon.png`, 256 × 256 PNG with transparent rounded
+  corners (radius 22.37 %). Tools, prototypes and archived projects with no icon of
+  their own get none: drop the `<img>` paragraph and start at the `<h1>`. No made-up
+  monogram tiles.
+- No badges, shields, star charts or contributor images.
+- Use absolute URLs in the link row; relative `../../` paths break on GitHub.
+- The link row holds only links that exist: website, documentation, App Store,
+  releases, privacy. Two to four links. Leave it out if there are none.
+
+## Body, in this order
+
+Leave out a section that has nothing true to say. Do not add others above Licence.
+
+1. **Facts.** Three to five bullets straight after the header, no heading: platform,
+   language, where data lives, what it talks to. Bold the key noun only.
+2. **Status** (optional). One GitHub alert (`> [!NOTE]` or `> [!WARNING]`) for
+   pre-alpha, prototype, private or unmaintained work. One or two sentences.
+3. `## Documentation`. Where the docs are. If they fit, a short *Getting started*:
+   requirements and at most about ten lines of commands. Long reference material
+   lives in `docs/`, linked from here.
+4. `## Features`. Bullets, one line each where possible. `###` subgroups when there
+   are more than about eight.
+5. `## Screenshots`. Only images committed to the repository or the website. At most
+   three; link to the rest.
+6. `## Security`. One line pointing to `SECURITY.md` or private vulnerability
+   reporting. Omit on private repositories.
+7. `## Licence`. Licence name and file link. Independence disclaimer here when the
+   project works with another company's product.
+8. `## Credits`. Author, notable upstream projects. Optional.
+
+The account profile (`magrathean-uk/magrathean-uk`) is a product index: the same
+header, then one table row per public product (icon if it has one, name, one line),
+then the contribution graph. It is the only page with a graph.
+
+Private and operational repositories (infrastructure, internal tools) keep the same
+header and order; their *Documentation* section is an index of the operating docs.
+
+## Writing
+
+- Plain UK English. Short sentences. Say what it does, not how it feels.
+- No marketing words: powerful, seamless, blazing, robust, cutting-edge, effortless,
+  leverage, unlock, elevate, "designed to", "whether you're".
+- No emoji, no decorative horizontal rules, no "Why X?" or "Overview" sections that
+  repeat the tagline, no closing summary.
+- Say each thing once. The tagline, About text and first fact bullet must not repeat
+  one another word for word.
+- No agent narration ("This README", "In this repository you will find"), no internal
+  notes, no AI-model or tool names unless the product is about them.
+- Versions are never hard-coded in the README. Releases page links cover that.
+- Keep it short: a typical public README is 60 to 150 lines.
+
+## About box
+
+- Description: one sentence, no trailing full stop, no product name prefix
+  ("Tescam: ..."), no status words ("half-baked"). Matches the tagline in meaning.
+- Website: the product page when there is one.
+- Topics: three to eight, lower case, platform and domain (`ios`, `macos`, `swift`,
+  `self-hosted`, `security`).
+
+## Versions and releases
+
+Products shipped to the App Store use calendar versions, `YYYY.M.N`
+(`2026.12.0`, `2026.12.1`, `2027.1.0`): year, month without a leading zero (Apple
+rejects `2027.01`), then a counter that starts at 0 each month. One number covers
+every platform of an app. The git tag, the GitHub Release title and the changelog
+heading are the same string, with no `v` prefix. Older `v1.x` tags stay as history
+and are not rewritten. Other repositories may keep semantic versions, still without a
+version number in the README.
+
+## Checklist
+
+- [ ] Real product icon at `.github/icon.png` (256 × 256, rounded corners), or no icon at all.
+- [ ] Header matches the snippet above; no badges.
+- [ ] Sections appear in the order above; nothing above Licence that is not listed.
+- [ ] No marketing words, emoji, repeated paragraphs or hard-coded versions.
+- [ ] Every link and image resolves.
+- [ ] About description, website and topics set.
