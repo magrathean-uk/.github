@@ -54,9 +54,15 @@ Leave out a section that has nothing true to say. Do not add others above Licenc
    project works with another company's product.
 8. `## Credits`. Author, notable upstream projects. Optional.
 
-The account profile (`magrathean-uk/magrathean-uk`) is a product index: the same
-header, then one table row per public product (icon if it has one, name, one line),
-then the contribution graph. It is the only page with a graph.
+The account profile (`magrathean-uk/magrathean-uk`) is a grouped product index: the
+same header, then one `##` section per group: Apple apps, Self-hosted and browser,
+Tools and services, Games. Products people install and use (apps, self-hosted
+services, extensions, games) sit in a three-column grid: 64 px icon, linked name, one
+short line of plain text (not `<sub>`: GitHub sets its line height to 0, so a wrapped
+line overlaps). Command-line tools, libraries and web services go in a bullet list
+(linked name, one line), icon or not. No empty grid cells: a short last row simply ends.
+The contribution graph comes last, folded in a closed `<details>`. It is the only page
+with a graph. Pin the six Apple apps on the profile (pins are set in the GitHub web UI).
 
 Private and operational repositories (infrastructure, internal tools) keep the same
 header and order; their *Documentation* section is an index of the operating docs.
