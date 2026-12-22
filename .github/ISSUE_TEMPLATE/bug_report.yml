@@ -1,19 +1,29 @@
 name: Bug report
-description: Report a reproducible defect in this repository
-title: "[Bug]: "
+description: Something does not work as it should
 labels: ["bug"]
+assignees: ["magrathean-uk"]
 body:
   - type: markdown
     attributes:
       value: |
-        Report vulnerabilities privately using the affected repository's security policy, or the [shared security policy](https://github.com/magrathean-uk/.github/blob/main/SECURITY.md) if it has none. Do not include credentials, personal data, production configuration, or licensed private assets.
+        This report will be public. Leave out passwords, private keys, tokens and any configuration file that contains them; names, e-mail addresses and other personal details, yours or anybody else's; the names and addresses of customers, servers or websites that are not public; and anything else you may not share. Check screenshots as well.
+
+        Do not report a security problem here. Follow this repository's security policy, or the [shared security policy](https://github.com/magrathean-uk/.github/blob/main/SECURITY.md) if it has none.
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: What you saw, with the exact error message if there was one, and what it stopped you from doing.
+    validations:
+      required: true
 
   - type: input
     id: version
     attributes:
       label: Version or commit
-      description: Release, build, package version, image tag, or commit SHA where the defect occurs.
-      placeholder: "v1.2.3, build 42, or abc1234"
+      description: The release, build or commit you used. If you cannot find it, write "unknown" and the date, and add the web address if you used it in a browser.
+      placeholder: "2026.12.0, build 42, abc1234, or unknown"
     validations:
       required: true
 
@@ -21,16 +31,8 @@ body:
     id: environment
     attributes:
       label: Environment
-      description: Operating system, device or architecture, runtime/toolchain, deployment mode, and relevant dependency versions.
+      description: The device and its operating system, the browser or runtime if there is one, and how you installed it.
       placeholder: "Operating system and version; browser or runtime if relevant"
-    validations:
-      required: true
-
-  - type: textarea
-    id: description
-    attributes:
-      label: Defect
-      description: Describe the failure and its practical impact.
     validations:
       required: true
 
@@ -38,11 +40,11 @@ body:
     id: reproduction
     attributes:
       label: Reproduction steps
-      description: Provide the smallest deterministic sequence that reproduces the defect.
+      description: The steps that led to it. If it does not happen every time, say how often it does.
       placeholder: |
-        1. Configure ...
-        2. Run ...
-        3. Observe ...
+        1. Open ...
+        2. Choose, type or run ...
+        3. ...
     validations:
       required: true
 
@@ -50,30 +52,28 @@ body:
     id: expected
     attributes:
       label: Expected behaviour
-      description: State the result you expected and the contract or documentation supporting it.
+      description: One sentence is enough. Add a link if a page of the documentation says so.
     validations:
       required: true
 
   - type: textarea
-    id: actual
+    id: logs
     attributes:
-      label: Actual behaviour
-      description: State what happened instead, including exact errors or exit codes.
-    validations:
-      required: true
+      label: Error messages or log lines
+      description: Optional. Paste only the lines that matter, after removing anything private.
+      render: text
 
   - type: textarea
-    id: evidence
+    id: screenshots
     attributes:
-      label: Sanitised evidence
-      description: Add minimal logs, stack traces, screenshots, or diagnostic output after removing sensitive data.
-      render: shell
+      label: Screenshots or a short recording
+      description: Optional. Drag files into this box. Crop or blur anything private.
 
   - type: textarea
     id: regression
     attributes:
       label: Regression and workarounds
-      description: Note the last known working version, frequency, workaround, and whether data or service availability is at risk.
+      description: Note the last known working version, workaround, and whether data or service availability is at risk.
 
   - type: checkboxes
     id: confirmation
@@ -82,7 +82,7 @@ body:
       options:
         - label: I searched existing issues and documentation.
           required: true
-        - label: I removed credentials, personal data, production secrets, and other sensitive material.
+        - label: I removed passwords, private keys, personal details and everything else that should not be public.
           required: true
         - label: This is not a security vulnerability requiring private disclosure.
           required: true

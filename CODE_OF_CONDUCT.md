@@ -6,7 +6,9 @@ Magrathean UK repositories and community spaces follow the
 ## Reporting
 
 Report a conduct concern privately to <contact@magrathean.uk>. Include links, dates and the
-relevant context. Report a security vulnerability through [SECURITY.md](SECURITY.md) instead.
+relevant context. Report a security vulnerability through the affected repository's own
+security policy (its **Security and quality** tab), or the [shared policy](SECURITY.md) if it
+has none.
 
 ## Enforcement
 
