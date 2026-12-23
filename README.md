@@ -14,13 +14,13 @@
 - Applies to every [Magrathean UK](https://github.com/magrathean-uk) repository without a matching file of its own.
 - GitHub shows an inherited file; it does not copy it into the repository.
 - `README.md` and `LICENSE` are not inherited: every repository keeps its own.
-- The issue forms use the `bug` and `enhancement` labels, so a repository using them needs those labels.
+- The issue forms use the `bug`, `enhancement` and `documentation` labels, so a repository using them needs those labels.
 
 ## Documentation
 
 | File | Purpose |
 | --- | --- |
-| [Repository page standard](README-STANDARD.md) | Layout for every repository README and About box |
+| [Repository page standard](README-STANDARD.md) | Layout for the README and About box of every repository that is not a fork |
 | [Contributing](CONTRIBUTING.md) | Propose a change and understand licensing of contributions |
 | [Security](SECURITY.md) | Report a vulnerability privately |
 | [Support](SUPPORT.md) | Get help with a repository or a product |
@@ -29,8 +29,10 @@
 | [Issue forms](.github/ISSUE_TEMPLATE/) | Report a defect or propose an improvement |
 | [Pull request template](.github/PULL_REQUEST_TEMPLATE.md) | Explain a change and how it was checked |
 
-A repository's own issue templates replace this whole default set. See
-[GitHub's default community-file rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
+A repository's own issue templates replace this whole default set, including `config.yml`. Copy
+that file too: without it the issue page has no private-reporting link and offers a blank
+issue. Use `https://` addresses in `contact_links`, because GitHub leaves out `mailto:` links.
+See [GitHub's default community-file rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
 External contributions are accepted only for public repositories, under that repository's own
 licence. Private and proprietary repositories are maintainer-only. See

@@ -1,26 +1,18 @@
 name: Feature request
 description: Propose a capability or a material improvement
-title: "[Feature]: "
 labels: ["enhancement"]
+assignees: ["magrathean-uk"]
 body:
   - type: markdown
     attributes:
       value: |
-        Describe the problem before prescribing implementation. Do not include confidential requirements, credentials, personal data, or private customer information.
+        This request will be public. Leave out passwords, private keys, personal details, and anything confidential about your customers or your employer. Start with the problem; ideas for a solution come later.
 
   - type: textarea
     id: problem
     attributes:
       label: Problem and users
-      description: What concrete problem exists, who encounters it, and how often?
-    validations:
-      required: true
-
-  - type: textarea
-    id: current
-    attributes:
-      label: Current workflow
-      description: Explain how the task is handled now and why the existing behaviour is insufficient.
+      description: What are you trying to do, what gets in the way, and how do you manage today?
     validations:
       required: true
 
@@ -28,7 +20,7 @@ body:
     id: requirements
     attributes:
       label: Required outcome
-      description: State observable acceptance criteria without assuming a particular implementation.
+      description: What should happen instead? Describe the result you need, not how to build it.
     validations:
       required: true
 
@@ -59,5 +51,5 @@ body:
           required: true
         - label: The request describes an outcome rather than only a preferred technology.
           required: true
-        - label: I removed confidential, personal, and security-sensitive information.
+        - label: I removed passwords, private keys, personal details and everything else that should not be public.
           required: true

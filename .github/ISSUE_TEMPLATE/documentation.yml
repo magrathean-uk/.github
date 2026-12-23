@@ -1,0 +1,30 @@
+name: Documentation problem
+description: A page or file that is wrong, unclear or missing something
+labels: ["documentation"]
+assignees: ["magrathean-uk"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Leave out passwords, private keys, personal details and anything else you may not share.
+
+  - type: input
+    id: page
+    attributes:
+      label: Page or file
+      description: Its web address, or its path in the repository.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, unclear or missing
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: What it should say
+      description: Optional, if you know.
