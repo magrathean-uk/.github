@@ -1,4 +1,4 @@
-<!-- External contributions are accepted only for public repositories, subject to the target repository's published licence and contribution terms. Private repositories are maintainer-only. -->
+<!-- Outside pull requests are accepted only in public repositories with an open-source licence (MIT, Apache-2.0, GPL-3.0 or AGPL-3.0). Public repositories with a proprietary licence, or with no licence file, do not take outside code; open an issue there instead. -->
 
 ## Change and reason
 
@@ -24,4 +24,4 @@
 - [ ] I removed credentials, private keys, private configuration, personal and customer data, and confidential material.
 - [ ] I identified applicable licence and provenance terms for added material.
 - [ ] I updated documentation affected by this change.
-- [ ] I included a DCO sign-off if the affected open-source repository requires one, or this does not apply.
+- [ ] Every commit is signed off (`git commit -s`).
