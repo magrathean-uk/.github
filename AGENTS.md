@@ -14,7 +14,6 @@ There is nothing to build, test or lint as a program: the product is the text th
 | `LEGAL.md` | Legal notice for the whole account | Only here; others link to it |
 | `README-STANDARD.md` | Layout for every README and About box | Only here |
 | `README.md`, `LICENSE` | This repository's own | Only here; neither is inherited |
-| `.github/workflows/` | Two workflows that tag each commit on `main` as `build-<date>-<commit>` | Only here |
 | `.clean-development.json` | Settings for the `clean-development` clean-up tool | Only here |
 
 ## What must stay true
@@ -36,8 +35,6 @@ There is nothing to build, test or lint as a program: the product is the text th
   `README.md` lists the labels; keep that list and the forms the same.
 - Promise no response time. `SECURITY.md` and `SUPPORT.md` say best effort, and a form must not
   promise more.
-- The two workflows only add tags. They never move or delete one, so a tag always points to the
-  commit it names.
 
 ## Checks
 
@@ -45,14 +42,14 @@ Run these from the repository root after `git fetch origin`:
 
 ```bash
 git diff --check origin/main
-ruby -ryaml -e 'ARGV.each { |f| YAML.load_file(f); puts "#{f} parses" }' .github/ISSUE_TEMPLATE/*.yml .github/workflows/*.yml
+ruby -ryaml -e 'ARGV.each { |f| YAML.load_file(f); puts "#{f} parses" }' .github/ISSUE_TEMPLATE/*.yml
 grep -nEo '\]\([^):]+\)|src="[^":[]+"' *.md .github/*.md
 ```
 
 The first compares with `origin/main` because plain `git diff --check` sees nothing once a change
 is staged. The third lists the relative links and image paths in the Markdown files: open each
 target from the folder of the file that holds it. The bare `icon.png` in `README-STANDARD.md` is
-an example, not a file. For a workflow change also run `actionlint`.
+an example, not a file.
 
 In a form, check by eye that every `id` and `label` is unique, that required questions are ones a
 visitor can answer, and that a field with `render` is not the one asking for screenshots, because
@@ -72,15 +69,15 @@ A repository inherits a file from the first three rows of the table unless it ha
 ## What needs the owner's approval first
 
 - **A merge or push to `main`.** It changes the public pages of all inheriting repositories at
-  once and starts the tagging. Work on a branch and open a pull request; the owner merges it.
+  once. Work on a branch and open a pull request; the owner merges it.
 - **Legal wording.** Propose it in an issue; the owner makes the edit, because it binds
   MAGRATHEAN UK LTD, which publishes the repositories. It is in
   `LEGAL.md`, `LICENSE`, "Licensing and sign-off" and the paragraph on who may contribute in
   `CONTRIBUTING.md`, "Scope" and "Handling" in `SECURITY.md`, "Enforcement" in
   `CODE_OF_CONDUCT.md`, the best-effort statement at the end of `SUPPORT.md`, "Licence" in
   `README.md`, and the contribution and sign-off lines of the pull request template.
-- **Starting a workflow by hand, or changing its triggers or permissions.** Both workflows can
-  write to this repository.
+- **Adding a GitHub Actions workflow.** There is none. One with a write token could change the
+  public pages of every inheriting repository.
 - **Repository settings**, such as private vulnerability reporting, labels or rulesets. They are
   not in Git, so a change leaves no diff to review.
 
