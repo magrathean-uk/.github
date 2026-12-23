@@ -9,8 +9,8 @@ us only changes to what the fork adds.
 
 External contributions are accepted only for public repositories under a permissive or
 copyleft licence, and only under that repository's published terms. Proprietary repositories
-do not accept outside code. Teslatlas Hub and bmwatlas Hub are maintained only by their owner;
-see each repository's own `CONTRIBUTING.md` for its contributor terms.
+do not accept outside code. Tesatlas Hub is maintained only by its owner; see its own
+`CONTRIBUTING.md` for its contributor terms.
 
 ## Before making a change
 
