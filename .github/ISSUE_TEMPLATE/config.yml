@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Get help or ask a question
+    url: https://github.com/magrathean-uk/.github/blob/main/SUPPORT.md
+    about: What belongs in an issue, and where to write if yours does not.
   - name: Report a security vulnerability privately
     url: https://github.com/magrathean-uk/.github/blob/main/SECURITY.md
-    about: Follow the affected repository's security policy, or this default if it has none. Do not post vulnerability details in a public issue.
+    about: Open the affected repository's Security and quality tab and choose Report a vulnerability. This link shows the default policy and e-mail address. Do not post vulnerability details in a public issue.

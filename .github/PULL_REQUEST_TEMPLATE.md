@@ -14,14 +14,14 @@
 
 ## Evidence
 
-<!-- Add sanitised screenshots or logs only where useful. Never post vulnerability details here; follow the affected repository's SECURITY.md. -->
+<!-- Add sanitised screenshots or logs only where useful. Never post vulnerability details here; follow the affected repository's security policy. -->
 
 ## Checklist
 
 - [ ] I followed the affected repository's contribution instructions and licence.
 - [ ] I changed the source of truth and preserved unrelated work.
 - [ ] I recorded relevant checks, results, and remaining gaps above.
-- [ ] I removed credentials, private configuration, personal data, and confidential material.
+- [ ] I removed credentials, private keys, private configuration, personal and customer data, and confidential material.
 - [ ] I identified applicable licence and provenance terms for added material.
 - [ ] I updated documentation affected by this change.
 - [ ] I included a DCO sign-off if the affected open-source repository requires one, or this does not apply.
