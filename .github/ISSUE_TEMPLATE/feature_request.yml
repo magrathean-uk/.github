@@ -8,6 +8,8 @@ body:
       value: |
         This request will be public. Leave out passwords, private keys, personal details, and anything confidential about your customers or your employer. Start with the problem; ideas for a solution come later.
 
+        Do not report a security problem here. Follow this repository's security policy, or the [shared security policy](https://github.com/magrathean-uk/.github/blob/main/SECURITY.md) if it has none.
+
   - type: textarea
     id: problem
     attributes:

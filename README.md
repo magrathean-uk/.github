@@ -26,12 +26,12 @@
 | [Support](SUPPORT.md) | Get help with a repository or a product |
 | [Code of conduct](CODE_OF_CONDUCT.md) | Participation and enforcement |
 | [Legal notice](LEGAL.md) | Publisher, licences, trade marks and contributions across the account |
-| [Issue forms](.github/ISSUE_TEMPLATE/) | Report a defect or propose an improvement |
+| [Issue forms](.github/ISSUE_TEMPLATE/) | Report a defect or a documentation problem, or propose an improvement |
 | [Pull request template](.github/PULL_REQUEST_TEMPLATE.md) | Explain a change and how it was checked |
 
 A repository's own issue templates replace this whole default set, including `config.yml`. Copy
-that file too: without it the issue page has no private-reporting link and offers a blank
-issue. Use `https://` addresses in `contact_links`, because GitHub leaves out `mailto:` links.
+that file too: without it the issue page loses the help and security links set there and offers
+a blank issue. Use `https://` addresses in `contact_links`, because GitHub leaves out `mailto:` links.
 See [GitHub's default community-file rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
 External contributions are accepted only for public repositories, under that repository's own

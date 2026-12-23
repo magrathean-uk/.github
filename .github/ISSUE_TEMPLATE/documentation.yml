@@ -8,6 +8,8 @@ body:
       value: |
         This report will be public. Leave out passwords, private keys, personal details and anything else you may not share.
 
+        Do not report a security problem here. Follow this repository's security policy, or the [shared security policy](https://github.com/magrathean-uk/.github/blob/main/SECURITY.md) if it has none.
+
   - type: input
     id: page
     attributes:

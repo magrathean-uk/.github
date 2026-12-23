@@ -12,8 +12,8 @@ write to us only about changes made in the fork.
 Do not open a public issue, discussion or pull request for a suspected vulnerability.
 
 - Open the repository that has the problem, choose its **Security and quality** tab, then
-  **Report a vulnerability**. If a link in an issue form or a README brought you to this page,
-  go back to that repository first.
+  **Report a vulnerability**. If you are reading this page in `magrathean-uk/.github` and the
+  problem is in another repository, go to that repository first.
 - If there is no such button, or you have no GitHub account, email <contact@magrathean.uk>
   with the subject `SECURITY: <repository>`.
 

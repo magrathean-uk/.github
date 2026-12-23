@@ -20,7 +20,8 @@ There is nothing to build, test or lint as a program: the product is the text th
 ## What must stay true
 
 - Every sentence in a shared file holds for every repository that shows it: an app, a
-  command-line tool, a browser game, a fork. So name no single product, language or runtime.
+  command-line tool, a browser game, a fork. So never assume a particular product, language or
+  runtime. A link or a rule that names a product and is true on every page is fine.
 - Public issues and private reports stay apart. Each form and policy sends a vulnerability to
   the private route, because a report in a public issue exposes users before there is a fix.
 - Never ask a reporter for credentials, private keys, personal data or private examples, and
@@ -45,12 +46,13 @@ Run these from the repository root after `git fetch origin`:
 ```bash
 git diff --check origin/main
 ruby -ryaml -e 'ARGV.each { |f| YAML.load_file(f); puts "#{f} parses" }' .github/ISSUE_TEMPLATE/*.yml .github/workflows/*.yml
-grep -nEo '\]\([^):]+\)' *.md .github/*.md
+grep -nEo '\]\([^):]+\)|src="[^":]+"' *.md .github/*.md
 ```
 
 The first compares with `origin/main` because plain `git diff --check` sees nothing once a change
-is staged. The third lists the relative links in the Markdown files: open each target from the
-folder of the file that holds it. For a workflow change also run `actionlint`.
+is staged. The third lists the relative links and image paths in the Markdown files: open each
+target from the folder of the file that holds it. The bare `icon.png` in `README-STANDARD.md` is
+an example, not a file. For a workflow change also run `actionlint`.
 
 In a form, check by eye that every `id` and `label` is unique, that required questions are ones a
 visitor can answer, and that a field with `render` is not the one asking for screenshots, because
