@@ -14,7 +14,7 @@
 
 ## Evidence
 
-<!-- Add sanitised screenshots or logs only where useful. Never post vulnerability details here; follow the affected repository's SECURITY.md. -->
+<!-- Add sanitised screenshots or logs only where useful. Never post vulnerability details here; follow the affected repository's security policy. -->
 
 ## Checklist
 

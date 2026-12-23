@@ -5,4 +5,4 @@ contact_links:
     about: What belongs in an issue, and where to write if yours does not.
   - name: Report a security vulnerability privately
     url: https://github.com/magrathean-uk/.github/blob/main/SECURITY.md
-    about: Open the Security and quality tab of the affected repository and choose Report a vulnerability. This link shows the default policy and the e-mail address. Do not post vulnerability details in a public issue.
+    about: Open the affected repository's Security and quality tab and choose Report a vulnerability. This link shows the default policy and e-mail address. Do not post vulnerability details in a public issue.

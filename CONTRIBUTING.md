@@ -44,5 +44,6 @@ Describe the problem, the approach and the affected behaviour. Include verificat
 and their results, and any skipped checks. Note security, privacy, licensing, dependency and
 compatibility effects where relevant. Follow the [code of conduct](CODE_OF_CONDUCT.md). Report
 a vulnerability privately through the affected repository's own security policy (its
-**Security and quality** tab), or the [shared policy](SECURITY.md) if it has none, never in a
-public issue or pull request.
+**Security and quality** tab), never in a public issue or pull request. Use the
+[shared policy](SECURITY.md) if it has none, if you have no GitHub account, or if the problem is
+in what a fork adds.

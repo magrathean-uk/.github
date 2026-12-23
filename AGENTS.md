@@ -46,7 +46,7 @@ Run these from the repository root after `git fetch origin`:
 ```bash
 git diff --check origin/main
 ruby -ryaml -e 'ARGV.each { |f| YAML.load_file(f); puts "#{f} parses" }' .github/ISSUE_TEMPLATE/*.yml .github/workflows/*.yml
-grep -nEo '\]\([^):]+\)|src="[^":]+"' *.md .github/*.md
+grep -nEo '\]\([^):]+\)|src="[^":[]+"' *.md .github/*.md
 ```
 
 The first compares with `origin/main` because plain `git diff --check` sees nothing once a change

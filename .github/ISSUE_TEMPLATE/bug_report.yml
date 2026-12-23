@@ -22,7 +22,7 @@ body:
     id: version
     attributes:
       label: Version or commit
-      description: The release, build or commit you used. If you cannot find it, write "unknown" and the date, and add the web address if you used it in a browser.
+      description: The release, build or commit you used. If you cannot find it, write "unknown" and the date, and add the web address if you used it on a public website.
       placeholder: "2026.12.0, build 42, abc1234, or unknown"
     validations:
       required: true

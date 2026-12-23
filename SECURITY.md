@@ -5,7 +5,8 @@ own `SECURITY.md`. A repository-specific policy takes precedence over this one.
 
 Some repositories here are forks of other people's projects; GitHub shows "forked from" under
 the repository name. Report a problem in the original code to the original project, and
-write to us only about changes made in the fork.
+write to us only about changes made in the fork, even if the fork shows the original project's
+policy.
 
 ## Report a vulnerability privately
 
@@ -14,7 +15,7 @@ Do not open a public issue, discussion or pull request for a suspected vulnerabi
 - Open the repository that has the problem, choose its **Security and quality** tab, then
   **Report a vulnerability**. If you are reading this page in `magrathean-uk/.github` and the
   problem is in another repository, go to that repository first.
-- If there is no such button, or you have no GitHub account, email <contact@magrathean.uk>
+- If our repository has no such button, or you have no GitHub account, email <contact@magrathean.uk>
   with the subject `SECURITY: <repository>`.
 
 Do not send live credentials, private keys, access tokens, personal data or production data.

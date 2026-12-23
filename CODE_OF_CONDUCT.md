@@ -7,8 +7,8 @@ Magrathean UK repositories and community spaces follow the
 
 Report a conduct concern privately to <contact@magrathean.uk>. Include links, dates and the
 relevant context. Report a security vulnerability through the affected repository's own
-security policy (its **Security and quality** tab), or the [shared policy](SECURITY.md) if it
-has none.
+security policy (its **Security and quality** tab). Use the [shared policy](SECURITY.md) if it
+has none, if you have no GitHub account, or if the problem is in what a fork adds.
 
 ## Enforcement
 

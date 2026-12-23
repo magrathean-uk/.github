@@ -19,8 +19,9 @@ version or commit, environment, reproduction steps, and expected and actual beha
 
 Do not post credentials, private keys, personal or customer data, the names or addresses of
 private systems, or production configuration. Report a suspected vulnerability privately
-through the affected repository's own security policy (its **Security and quality** tab), or
-the [shared policy](SECURITY.md) if it has none.
+through the affected repository's own security policy (its **Security and quality** tab). Use
+the [shared policy](SECURITY.md) if it has none, if you have no GitHub account, or if the
+problem is in what a fork adds.
 
 ## Other enquiries
 
