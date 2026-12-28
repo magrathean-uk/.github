@@ -47,9 +47,11 @@ no build, test or lint command; preview the affected Markdown and forms instead.
 For a non-sensitive defect, use the affected repository's issue tracker. For a problem with
 these shared defaults, use [this repository's issues](https://github.com/magrathean-uk/.github/issues).
 
+For a question, or if you have no GitHub account, see [Support](SUPPORT.md#other-enquiries).
+
 ## Security
 
-Report a vulnerability through [SECURITY.md](SECURITY.md).
+Report a vulnerability privately on this repository's [security page](https://github.com/magrathean-uk/.github/security).
 
 ## Licence
 
