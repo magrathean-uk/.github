@@ -11,7 +11,7 @@
   <a href="https://github.com/magrathean-uk/.github/blob/main/README-STANDARD.md">Repository page standard</a>
 </p>
 
-- Applies to every [Magrathean UK](https://github.com/magrathean-uk) repository without a matching file of its own.
+- Applies to every [Magrathean UK](https://github.com/magrathean-uk) repository without a matching file of its own. The issue forms and their `config.yml` count as one set.
 - GitHub shows an inherited file; it does not copy it into the repository.
 - `README.md` and `LICENSE` are not inherited: every repository keeps its own.
 - The issue forms use the `bug`, `enhancement` and `documentation` labels, so a repository using them needs those labels.
@@ -29,10 +29,19 @@
 | [Issue forms](.github/ISSUE_TEMPLATE/) | Report a defect or a documentation problem, or propose an improvement |
 | [Pull request template](.github/PULL_REQUEST_TEMPLATE.md) | Explain a change and how it was checked |
 
-A repository's own issue templates replace this whole default set, including `config.yml`. Copy
-that file too: without it the issue page loses the help and security links set there and offers
-a blank issue. Use `https://` addresses in `contact_links`, because GitHub leaves out `mailto:` links.
-See [GitHub's default community-file rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
+The issue forms and `config.yml` are inherited together or not at all. What counts is the
+repository's own `.github/ISSUE_TEMPLATE/` folder:
+
+| Valid files of its own there | What its issue page uses |
+| --- | --- |
+| None | The whole shared set: the forms and the contact links |
+| Only `config.yml` | Only that file: none of the shared forms, nor their warnings about public data |
+| Only an issue template | Only that template: no shared form and no shared help or security link, and a blank issue is offered |
+
+So to change only a contact link, or to add or change one form, first copy every file from
+[this folder](.github/ISSUE_TEMPLATE/), then edit the copies. Later changes made here do not
+reach the copies. Use `https://` addresses in `contact_links`, because GitHub leaves out
+`mailto:` links. See [GitHub's default community-file rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
 External contributions are accepted only for public repositories, under that repository's own
 licence. Private and proprietary repositories are maintainer-only. See
