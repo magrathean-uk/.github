@@ -9,7 +9,7 @@ There is nothing to build, test or lint as a program: the product is the text th
 | Path | What it is | Where it shows |
 | --- | --- | --- |
 | `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md` | Default policies | Every repository without its own copy |
-| `.github/ISSUE_TEMPLATE/` | Default issue forms, and `config.yml` with the contact links | Every repository without issue templates of its own |
+| `.github/ISSUE_TEMPLATE/` | Default issue forms, and `config.yml` with the contact links | Every repository with neither an issue template nor a `config.yml` of its own in that folder |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Default pull request text | Every repository without its own |
 | `LEGAL.md` | Legal notice for the whole account | Only here; others link to it |
 | `README-STANDARD.md` | Layout for every README and About box | Only here |
@@ -26,9 +26,10 @@ There is nothing to build, test or lint as a program: the product is the text th
 - Never ask a reporter for credentials, private keys, personal data or private examples, and
   say on each form that the report is public.
 - Every contact address and link is public and opens for a visitor who is not signed in.
-- A repository's own file replaces the shared one completely. One issue template of its own
-  switches off the whole shared set, `config.yml` included. So a rule that must hold everywhere
-  has to be in those repositories' own files as well.
+- A repository's own file replaces the shared one completely. One valid issue template
+  or a valid `config.yml` of its own in `.github/ISSUE_TEMPLATE/`, even alone, switches off the
+  whole shared set, forms and `config.yml` both. So a rule that must hold everywhere has to be
+  in those repositories' own files as well.
 - A relative link in a shared file opens the file in this repository, even when the page is
   shown on another one. Say "the affected repository's own policy" where that is what you mean.
 - The forms set labels, and GitHub drops a label that the target repository does not have.
@@ -63,8 +64,10 @@ gh repo list magrathean-uk --visibility public --limit 200 --json name --jq '.[]
 gh api 'repos/magrathean-uk/NAME/git/trees/HEAD?recursive=1' --jq '.tree[].path'
 ```
 
-A repository inherits a file from the first three rows of the table unless it has its own in
-`.github/`, the root or `docs/`. For the issue forms, any one template of its own counts.
+A repository inherits a policy or the pull request template unless it has its own in `.github/`,
+the root or `docs/`. For the issue forms, look only in its `.github/ISSUE_TEMPLATE/`: it inherits
+the whole set if that folder has no valid issue template and no valid `config.yml`, and none of it
+if either is there.
 
 ## What needs the owner's approval first
 
